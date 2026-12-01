@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm rinradasai-ui </h1>
+  <h1>Hi there, I'm rinradasai-ui </h1>
   <p> Information Technology Student, Faculty of Liberal Arts and Science, Kasetsart University, Kamphaeng Saen Campus</p>
   <p><strong>Web Designer</strong></p>
   <p>
