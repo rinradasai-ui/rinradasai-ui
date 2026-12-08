@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/53/d0/0e/53d00eb609531e0f703c6224644aba5f.jpg"width="400" height="250"/>
-</p>
+  <img src="https://wsrv.nl/?url=https://i.pinimg.com/736x/53/d0/0e/53d00eb609531e0f703c6224644aba5f.jpg&w=1000&h=280&fit=cover&a=attention" width="100%" />
 </p>
 <div align="center">
   <h1>Hi there, I'm rinradasai-ui </h1>
