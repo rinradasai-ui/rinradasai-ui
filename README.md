@@ -1,5 +1,5 @@
 <p align="center">
- <img src="https://i.pinimg.com/1200x/f1/ed/af/f1edaf89fa6320fca25e16efa20d9525.jpg" width="100%"height="280"&w=1000&h=280&fit=cover&a=attention" width="100%" />
+ <img src="https://i.pinimg.com/736x/96/4c/cf/964ccff60b6b5562107c507be38d966d.jpg" width="100%"height="280"&w=1000&h=280&fit=cover&a=attention" width="100%" />
 </p>
 <div align="center">
   <h1>Hi there, I'm Rinrada </h1>
